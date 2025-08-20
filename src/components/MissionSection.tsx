@@ -1,0 +1,63 @@
+import { Heart, Shield, Home, Stethoscope } from "lucide-react";
+
+const MissionSection = () => {
+  const features = [
+    {
+      icon: Heart,
+      title: "Rescue with Love",
+      description: "We respond to every call about a stray or abandoned dog, providing immediate care and safety."
+    },
+    {
+      icon: Stethoscope,
+      title: "Medical Care",
+      description: "Every rescued dog receives comprehensive medical treatment, vaccinations, and rehabilitation."
+    },
+    {
+      icon: Shield,
+      title: "Safe Sanctuary",
+      description: "Our facility provides a secure, loving environment where dogs can heal and prepare for adoption."
+    },
+    {
+      icon: Home,
+      title: "Forever Homes",
+      description: "We carefully match each dog with the perfect family, ensuring lifelong happiness for both."
+    }
+  ];
+
+  return (
+    <section className="py-20 bg-muted/30">
+      <div className="container mx-auto px-4">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl font-bold mb-4">
+            Our Mission to
+            <span className="bg-gradient-hero bg-clip-text text-transparent"> Save Lives</span>
+          </h2>
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+            We believe every street dog deserves compassion, care, and a chance at happiness. 
+            Our comprehensive approach ensures no dog is left behind.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {features.map((feature, index) => {
+            const Icon = feature.icon;
+            return (
+              <div 
+                key={index} 
+                className="text-center p-6 rounded-lg bg-card shadow-soft hover:shadow-warm transition-all duration-300 transform hover:scale-105"
+              >
+                <div className="w-16 h-16 bg-gradient-hero rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Icon className="h-8 w-8 text-primary-foreground" />
+                </div>
+                <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
+                <p className="text-muted-foreground">{feature.description}</p>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default MissionSection;
