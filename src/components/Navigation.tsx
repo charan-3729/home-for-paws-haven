@@ -25,7 +25,7 @@ const Navigation = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3 font-bold text-xl text-primary">
             <img 
-              src="/lovable-uploads/d09e19e9-2d42-41cd-bc66-b57f5467adf9.png" 
+              src="/lovable-uploads/82f96111-5c9f-4e85-8bf9-4d86c5be0fd6.png" 
               alt="Home4Dogs Logo" 
               className="h-10 w-10"
             />
