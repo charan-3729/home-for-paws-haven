@@ -23,8 +23,12 @@ const Navigation = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-2 font-bold text-xl text-primary">
-            <Heart className="h-8 w-8 text-primary" />
+          <Link to="/" className="flex items-center space-x-3 font-bold text-xl text-primary">
+            <img 
+              src="/lovable-uploads/d09e19e9-2d42-41cd-bc66-b57f5467adf9.png" 
+              alt="Home4Dogs Logo" 
+              className="h-10 w-10"
+            />
             <span className="bg-gradient-hero bg-clip-text text-transparent">Home4Dogs</span>
           </Link>
 
