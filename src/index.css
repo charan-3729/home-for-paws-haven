@@ -8,25 +8,25 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* Base colors - matching the logo's aesthetic */
-    --background: 35 15% 96%;
-    --foreground: 210 25% 15%;
+    /* Base colors - warm, welcoming palette */
+    --background: 45 20% 97%;
+    --foreground: 25 15% 15%;
 
     --card: 0 0% 100%;
-    --card-foreground: 210 25% 15%;
+    --card-foreground: 25 15% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 210 25% 15%;
+    --popover-foreground: 25 15% 15%;
 
-    /* Primary - deep navy blue from logo */
-    --primary: 210 85% 25%;
+    /* Primary - navy blue to match logo */
+    --primary: 210 100% 25%;
     --primary-foreground: 0 0% 98%;
-    --primary-hover: 210 85% 20%;
-    --primary-glow: 210 70% 40%;
+    --primary-hover: 210 100% 20%;
+    --primary-glow: 210 85% 35%;
 
-    /* Secondary - warm tan from logo background */
-    --secondary: 35 45% 70%;
-    --secondary-foreground: 210 25% 15%;
+    /* Secondary - warm tan to match logo */
+    --secondary: 35 35% 75%;
+    --secondary-foreground: 25 15% 25%;
 
     /* Muted tones */
     --muted: 35 15% 92%;
