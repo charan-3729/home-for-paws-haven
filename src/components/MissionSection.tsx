@@ -1,26 +1,34 @@
 import { Heart, Shield, Home, Stethoscope } from "lucide-react";
+import dog2 from "@/assets/dog-2.jpg";
+import dog5 from "@/assets/dog-5.jpg";
+import dog6 from "@/assets/dog-6.jpg";
+import dog3 from "@/assets/dog-3.jpg";
 
 const MissionSection = () => {
   const features = [
     {
       icon: Heart,
       title: "Rescue with Love",
-      description: "We respond to every call about a stray or abandoned dog, providing immediate care and safety."
+      description: "We respond to every call about a stray or abandoned dog, providing immediate care and safety.",
+      image: dog2
     },
     {
       icon: Stethoscope,
       title: "Medical Care",
-      description: "Every rescued dog receives comprehensive medical treatment, vaccinations, and rehabilitation."
+      description: "Every rescued dog receives comprehensive medical treatment, vaccinations, and rehabilitation.",
+      image: dog5
     },
     {
       icon: Shield,
       title: "Safe Sanctuary",
-      description: "Our facility provides a secure, loving environment where dogs can heal and prepare for adoption."
+      description: "Our facility provides a secure, loving environment where dogs can heal and prepare for adoption.",
+      image: dog6
     },
     {
       icon: Home,
       title: "Forever Homes",
-      description: "We carefully match each dog with the perfect family, ensuring lifelong happiness for both."
+      description: "We carefully match each dog with the perfect family, ensuring lifelong happiness for both.",
+      image: dog3
     }
   ];
 
@@ -44,13 +52,23 @@ const MissionSection = () => {
             return (
               <div 
                 key={index} 
-                className="text-center p-6 rounded-lg bg-card shadow-soft hover:shadow-warm transition-all duration-300 transform hover:scale-105"
+                className="group relative overflow-hidden rounded-lg bg-card shadow-soft hover:shadow-warm transition-all duration-300 transform hover:scale-105"
               >
-                <div className="w-16 h-16 bg-gradient-hero rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Icon className="h-8 w-8 text-primary-foreground" />
+                <div className="aspect-[4/3] overflow-hidden">
+                  <img
+                    src={feature.image}
+                    alt={feature.title}
+                    className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                    loading="lazy"
+                  />
                 </div>
-                <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
-                <p className="text-muted-foreground">{feature.description}</p>
+                <div className="p-6 text-center">
+                  <div className="w-16 h-16 bg-gradient-hero rounded-full flex items-center justify-center mx-auto mb-4 relative -mt-8 border-4 border-card">
+                    <Icon className="h-8 w-8 text-primary-foreground" />
+                  </div>
+                  <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
+                  <p className="text-muted-foreground">{feature.description}</p>
+                </div>
               </div>
             );
           })}
