@@ -70,19 +70,19 @@ export default function Contact() {
 
   const teamMembers = [
     {
-      name: "Dr. Sarah Chen",
+      name: "Dr. Maria Santos",
       role: "Veterinarian & Founder",
       description: "Leading our medical care and rescue operations",
       image: "/placeholder.svg"
     },
     {
-      name: "Mike Rodriguez",
+      name: "James Thompson",
       role: "Rescue Coordinator",
       description: "Coordinating emergency rescues and field operations",
       image: "/placeholder.svg"
     },
     {
-      name: "Emily Johnson",
+      name: "Priya Patel",
       role: "Adoption Specialist",
       description: "Helping dogs find their perfect forever families",
       image: "/placeholder.svg"
