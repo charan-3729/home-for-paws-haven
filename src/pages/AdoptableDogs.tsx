@@ -5,6 +5,10 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { Heart, MapPin, Calendar, Filter } from "lucide-react";
 import Navigation from "@/components/Navigation";
+import dog1 from "@/assets/dog-1.jpg";
+import dog2 from "@/assets/dog-2.jpg";
+import dog3 from "@/assets/dog-3.jpg";
+import dog4 from "@/assets/dog-4.jpg";
 
 interface Dog {
   id: number;
@@ -33,7 +37,7 @@ const mockDogs: Dog[] = [
     description: "Luna is a sweet and gentle dog who loves belly rubs and playing fetch. She's great with children and other dogs.",
     medicalNotes: "Fully vaccinated, spayed, microchipped",
     status: "Available",
-    images: ["/placeholder.svg"],
+    images: [dog1],
     rescueDate: "2024-01-15"
   },
   {
@@ -47,7 +51,7 @@ const mockDogs: Dog[] = [
     description: "Max is a loyal and protective companion. He's well-trained and would make an excellent guard dog for the right family.",
     medicalNotes: "Fully vaccinated, neutered, heartworm negative",
     status: "Available",
-    images: ["/placeholder.svg"],
+    images: [dog2],
     rescueDate: "2024-02-03"
   },
   {
@@ -61,7 +65,7 @@ const mockDogs: Dog[] = [
     description: "Bella is an energetic puppy who loves to play and explore. She's learning basic commands and is very food motivated.",
     medicalNotes: "Vaccinated, spayed, needs final booster shots",
     status: "Reserved",
-    images: ["/placeholder.svg"],
+    images: [dog3],
     rescueDate: "2024-02-20"
   },
   {
@@ -75,7 +79,7 @@ const mockDogs: Dog[] = [
     description: "Charlie is a calm senior dog who enjoys peaceful walks and cozy naps. Perfect for someone looking for a gentle companion.",
     medicalNotes: "Fully vaccinated, neutered, mild arthritis managed with medication",
     status: "Available",
-    images: ["/placeholder.svg"],
+    images: [dog4],
     rescueDate: "2024-01-28"
   }
 ];
