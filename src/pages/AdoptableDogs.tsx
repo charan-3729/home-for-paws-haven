@@ -5,8 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { Heart, MapPin, Calendar, Filter } from "lucide-react";
 import Navigation from "@/components/Navigation";
-import realDog1 from "@/assets/real-dog-1.jpg";
-import realDog2 from "@/assets/real-dog-2.jpg";
+// Using direct paths to uploaded images
 
 interface Dog {
   id: number;
@@ -26,31 +25,87 @@ interface Dog {
 const mockDogs: Dog[] = [
   {
     id: 1,
-    name: "Luna",
-    age: "2 years",
-    gender: "Female",
+    name: "Fluffy",
+    age: "3 years",
+    gender: "Male",
     size: "Medium",
     breed: "Rescue Dog",
-    location: "Downtown area",
-    description: "Luna is a sweet and gentle dog who loves belly rubs and playing fetch. She's great with children and other dogs.",
-    medicalNotes: "Fully vaccinated, spayed, microchipped",
+    location: "City park area",
+    description: "Fluffy is a gentle and calm dog with beautiful long fur. He loves quiet walks and is perfect for a peaceful home environment.",
+    medicalNotes: "Fully vaccinated, neutered, microchipped",
     status: "Available",
-    images: [realDog1, realDog2],
+    images: ["/lovable-uploads/d05e1c23-af0d-4567-baa2-6449b04bcae1.png"],
     rescueDate: "2024-01-15"
   },
   {
     id: 2,
-    name: "Max",
-    age: "4 years",
+    name: "Storm",
+    age: "2 years",
     gender: "Male",
     size: "Large",
     breed: "Rescue Dog",
-    location: "Industrial district",
-    description: "Max is a loyal and protective companion. He's well-trained and would make an excellent guard dog for the right family.",
+    location: "Suburban area",
+    description: "Storm is a stunning dog with striking blue eyes. He's energetic, loyal, and would make an excellent companion for active families.",
     medicalNotes: "Fully vaccinated, neutered, heartworm negative",
     status: "Available",
-    images: [realDog2, realDog1],
+    images: ["/lovable-uploads/c64e6438-bc6f-4973-b8c6-7d2d33a2f332.png"],
     rescueDate: "2024-02-03"
+  },
+  {
+    id: 3,
+    name: "Snowball",
+    age: "8 months",
+    gender: "Female",
+    size: "Small",
+    breed: "Rescue Dog",
+    location: "Residential street",
+    description: "Snowball is a young puppy with the sweetest disposition. She's still learning and would thrive in a patient, loving home.",
+    medicalNotes: "Vaccinated, spayed, needs final booster shots",
+    status: "Available",
+    images: ["/lovable-uploads/9e1f14ae-37a8-4a2f-8f6f-19f3d2d3404f.png"],
+    rescueDate: "2024-02-20"
+  },
+  {
+    id: 4,
+    name: "Buddy",
+    age: "4 years",
+    gender: "Male",
+    size: "Medium",
+    breed: "Rescue Dog",
+    location: "Highway rest area",
+    description: "Buddy is a resilient survivor with a heart full of love. Despite his tough past, he's gentle and ready for a second chance.",
+    medicalNotes: "Fully vaccinated, neutered, mild skin condition treated",
+    status: "Available",
+    images: ["/lovable-uploads/52ecdd5e-8e89-496d-ab8e-86e61f740ca3.png"],
+    rescueDate: "2024-01-28"
+  },
+  {
+    id: 5,
+    name: "Rusty",
+    age: "5 years",
+    gender: "Male",
+    size: "Medium",
+    breed: "Rescue Dog",
+    location: "Farm area",
+    description: "Rusty is a loyal and protective dog who bonds deeply with his family. He's great with children and has a calm, steady temperament.",
+    medicalNotes: "Fully vaccinated, neutered, microchipped",
+    status: "Available",
+    images: ["/lovable-uploads/9866fe24-4a3e-4b13-8fbe-fccdf7ab3c6b.png"],
+    rescueDate: "2024-02-10"
+  },
+  {
+    id: 6,
+    name: "Shadow",
+    age: "1 year",
+    gender: "Female",
+    size: "Small",
+    breed: "Rescue Dog",
+    location: "Industrial area",
+    description: "Shadow is a young dog with expressive eyes and a gentle soul. She's shy at first but warms up quickly to kind people.",
+    medicalNotes: "Fully vaccinated, spayed, recently treated for minor injuries",
+    status: "Available",
+    images: ["/lovable-uploads/182e6ea2-df68-4d12-b8f4-034f67157bd0.png"],
+    rescueDate: "2024-01-20"
   }
 ];
 
