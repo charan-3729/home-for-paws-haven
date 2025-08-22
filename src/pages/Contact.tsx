@@ -70,19 +70,19 @@ export default function Contact() {
 
   const teamMembers = [
     {
-      name: "Dr. Maria Santos",
-      role: "Veterinarian & Founder",
+      name: "B.Charan Tej Yadav",
+      role: "Founder and Manager",
       description: "Leading our medical care and rescue operations",
       image: "/placeholder.svg"
     },
     {
-      name: "James Thompson",
+      name: "Sampath Kumar",
       role: "Rescue Coordinator",
       description: "Coordinating emergency rescues and field operations",
       image: "/placeholder.svg"
     },
     {
-      name: "Priya Patel",
+      name: "Deekshith",
       role: "Adoption Specialist",
       description: "Helping dogs find their perfect forever families",
       image: "/placeholder.svg"
