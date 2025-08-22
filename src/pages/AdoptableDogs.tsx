@@ -5,13 +5,8 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { Heart, MapPin, Calendar, Filter } from "lucide-react";
 import Navigation from "@/components/Navigation";
-import dog1 from "@/assets/dog-1.jpg";
-import dog2 from "@/assets/dog-2.jpg";
-import dog3 from "@/assets/dog-3.jpg";
-import dog4 from "@/assets/dog-4.jpg";
-import dog5 from "@/assets/dog-5.jpg";
-import dog6 from "@/assets/dog-6.jpg";
-import heroDog from "@/assets/hero-dog.jpg";
+import realDog1 from "@/assets/real-dog-1.jpg";
+import realDog2 from "@/assets/real-dog-2.jpg";
 
 interface Dog {
   id: number;
@@ -35,12 +30,12 @@ const mockDogs: Dog[] = [
     age: "2 years",
     gender: "Female",
     size: "Medium",
-    breed: "Mixed Breed",
+    breed: "Rescue Dog",
     location: "Downtown area",
     description: "Luna is a sweet and gentle dog who loves belly rubs and playing fetch. She's great with children and other dogs.",
     medicalNotes: "Fully vaccinated, spayed, microchipped",
     status: "Available",
-    images: [dog1, dog2],
+    images: [realDog1, realDog2],
     rescueDate: "2024-01-15"
   },
   {
@@ -49,69 +44,13 @@ const mockDogs: Dog[] = [
     age: "4 years",
     gender: "Male",
     size: "Large",
-    breed: "German Shepherd Mix",
+    breed: "Rescue Dog",
     location: "Industrial district",
     description: "Max is a loyal and protective companion. He's well-trained and would make an excellent guard dog for the right family.",
     medicalNotes: "Fully vaccinated, neutered, heartworm negative",
     status: "Available",
-    images: [heroDog, dog3],
+    images: [realDog2, realDog1],
     rescueDate: "2024-02-03"
-  },
-  {
-    id: 3,
-    name: "Bella",
-    age: "1 year",
-    gender: "Female",
-    size: "Small",
-    breed: "Terrier Mix",
-    location: "Residential area",
-    description: "Bella is an energetic puppy who loves to play and explore. She's learning basic commands and is very food motivated.",
-    medicalNotes: "Vaccinated, spayed, needs final booster shots",
-    status: "Reserved",
-    images: [dog3, dog1],
-    rescueDate: "2024-02-20"
-  },
-  {
-    id: 4,
-    name: "Charlie",
-    age: "6 years",
-    gender: "Male",
-    size: "Medium",
-    breed: "Labrador Mix",
-    location: "Park area",
-    description: "Charlie is a calm senior dog who enjoys peaceful walks and cozy naps. Perfect for someone looking for a gentle companion.",
-    medicalNotes: "Fully vaccinated, neutered, mild arthritis managed with medication",
-    status: "Available",
-    images: [dog4, dog5],
-    rescueDate: "2024-01-28"
-  },
-  {
-    id: 5,
-    name: "Ruby",
-    age: "3 years",
-    gender: "Female",
-    size: "Medium",
-    breed: "Golden Retriever Mix",
-    location: "Suburban area",
-    description: "Ruby is a playful and friendly dog who loves water and playing fetch. She's great with kids and very social.",
-    medicalNotes: "Fully vaccinated, spayed, microchipped",
-    status: "Available",
-    images: [dog5, dog6],
-    rescueDate: "2024-02-10"
-  },
-  {
-    id: 6,
-    name: "Rocky",
-    age: "5 years",
-    gender: "Male",
-    size: "Large",
-    breed: "Husky Mix",
-    location: "Mountain area",
-    description: "Rocky is an active dog who loves hiking and outdoor adventures. He needs an experienced owner who can provide plenty of exercise.",
-    medicalNotes: "Fully vaccinated, neutered, hip x-rays clear",
-    status: "Available",
-    images: [dog6, heroDog],
-    rescueDate: "2024-01-20"
   }
 ];
 
@@ -217,7 +156,7 @@ export default function AdoptableDogs() {
           <CardContent>
             <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
               <Input
-                placeholder="Search by name or breed..."
+                placeholder="Search by name..."
                 value={filters.search}
                 onChange={(e) => handleFilterChange("search", e.target.value)}
               />
@@ -292,7 +231,6 @@ export default function AdoptableDogs() {
                   <div>
                     <CardTitle className="text-xl">{dog.name}</CardTitle>
                     <CardDescription className="flex items-center gap-4 mt-1">
-                      <span>{dog.breed}</span>
                       <span>{dog.age}</span>
                       <span>{dog.gender}</span>
                     </CardDescription>
