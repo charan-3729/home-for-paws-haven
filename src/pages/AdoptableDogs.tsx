@@ -9,6 +9,9 @@ import dog1 from "@/assets/dog-1.jpg";
 import dog2 from "@/assets/dog-2.jpg";
 import dog3 from "@/assets/dog-3.jpg";
 import dog4 from "@/assets/dog-4.jpg";
+import dog5 from "@/assets/dog-5.jpg";
+import dog6 from "@/assets/dog-6.jpg";
+import heroDog from "@/assets/hero-dog.jpg";
 
 interface Dog {
   id: number;
@@ -37,7 +40,7 @@ const mockDogs: Dog[] = [
     description: "Luna is a sweet and gentle dog who loves belly rubs and playing fetch. She's great with children and other dogs.",
     medicalNotes: "Fully vaccinated, spayed, microchipped",
     status: "Available",
-    images: [dog1],
+    images: [dog1, dog2],
     rescueDate: "2024-01-15"
   },
   {
@@ -51,7 +54,7 @@ const mockDogs: Dog[] = [
     description: "Max is a loyal and protective companion. He's well-trained and would make an excellent guard dog for the right family.",
     medicalNotes: "Fully vaccinated, neutered, heartworm negative",
     status: "Available",
-    images: [dog2],
+    images: [heroDog, dog3],
     rescueDate: "2024-02-03"
   },
   {
@@ -65,7 +68,7 @@ const mockDogs: Dog[] = [
     description: "Bella is an energetic puppy who loves to play and explore. She's learning basic commands and is very food motivated.",
     medicalNotes: "Vaccinated, spayed, needs final booster shots",
     status: "Reserved",
-    images: [dog3],
+    images: [dog3, dog1],
     rescueDate: "2024-02-20"
   },
   {
@@ -79,8 +82,36 @@ const mockDogs: Dog[] = [
     description: "Charlie is a calm senior dog who enjoys peaceful walks and cozy naps. Perfect for someone looking for a gentle companion.",
     medicalNotes: "Fully vaccinated, neutered, mild arthritis managed with medication",
     status: "Available",
-    images: [dog4],
+    images: [dog4, dog5],
     rescueDate: "2024-01-28"
+  },
+  {
+    id: 5,
+    name: "Ruby",
+    age: "3 years",
+    gender: "Female",
+    size: "Medium",
+    breed: "Golden Retriever Mix",
+    location: "Suburban area",
+    description: "Ruby is a playful and friendly dog who loves water and playing fetch. She's great with kids and very social.",
+    medicalNotes: "Fully vaccinated, spayed, microchipped",
+    status: "Available",
+    images: [dog5, dog6],
+    rescueDate: "2024-02-10"
+  },
+  {
+    id: 6,
+    name: "Rocky",
+    age: "5 years",
+    gender: "Male",
+    size: "Large",
+    breed: "Husky Mix",
+    location: "Mountain area",
+    description: "Rocky is an active dog who loves hiking and outdoor adventures. He needs an experienced owner who can provide plenty of exercise.",
+    medicalNotes: "Fully vaccinated, neutered, hip x-rays clear",
+    status: "Available",
+    images: [dog6, heroDog],
+    rescueDate: "2024-01-20"
   }
 ];
 
