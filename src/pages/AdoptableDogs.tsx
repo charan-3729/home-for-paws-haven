@@ -5,6 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { Heart, MapPin, Calendar, Filter } from "lucide-react";
 import Navigation from "@/components/Navigation";
+import AdoptionApplicationForm from "@/components/AdoptionApplicationForm";
 // Using direct paths to uploaded images
 
 interface Dog {
@@ -112,6 +113,8 @@ const mockDogs: Dog[] = [
 export default function AdoptableDogs() {
   const [dogs] = useState<Dog[]>(mockDogs);
   const [filteredDogs, setFilteredDogs] = useState<Dog[]>(mockDogs);
+  const [selectedDog, setSelectedDog] = useState<Dog | null>(null);
+  const [showApplicationForm, setShowApplicationForm] = useState(false);
   const [filters, setFilters] = useState({
     size: "",
     gender: "",
@@ -179,6 +182,11 @@ export default function AdoptableDogs() {
       setFilters({ size: "", gender: "", status: "", search: "" });
       setFilteredDogs(dogs);
     }
+  };
+
+  const handleApplyToAdopt = (dog: Dog) => {
+    setSelectedDog(dog);
+    setShowApplicationForm(true);
   };
 
   const getStatusColor = (status: Dog["status"]) => {
@@ -329,6 +337,7 @@ export default function AdoptableDogs() {
                   <Button 
                     className="flex-1"
                     disabled={dog.status !== "Available"}
+                    onClick={() => handleApplyToAdopt(dog)}
                   >
                     <Heart className="h-4 w-4 mr-2" />
                     {dog.status === "Available" ? "Apply to Adopt" : dog.status}
@@ -348,6 +357,18 @@ export default function AdoptableDogs() {
               No dogs match your current filters. Try adjusting your search criteria.
             </p>
           </div>
+        )}
+
+        {/* Adoption Application Form Modal */}
+        {selectedDog && (
+          <AdoptionApplicationForm 
+            dog={selectedDog}
+            isOpen={showApplicationForm}
+            onClose={() => {
+              setShowApplicationForm(false);
+              setSelectedDog(null);
+            }}
+          />
         )}
       </main>
     </div>
