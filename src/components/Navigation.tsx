@@ -1,11 +1,13 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Heart, Menu, X, Home, Dog, FileText, Phone, DollarSign } from "lucide-react";
+import { Heart, Menu, X, Home, Dog, FileText, Phone, DollarSign, LogIn, LogOut, User } from "lucide-react";
+import { useAuth } from "@/hooks/useAuth";
 
 const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);
   const location = useLocation();
+  const { user, signOut } = useAuth();
 
   const isActive = (path: string) => location.pathname === path;
 
@@ -53,8 +55,27 @@ const Navigation = () => {
             })}
           </div>
 
-          {/* CTA Button */}
-          <div className="hidden md:block">
+          {/* Auth & CTA Buttons */}
+          <div className="hidden md:flex items-center space-x-3">
+            {user ? (
+              <>
+                <div className="flex items-center space-x-2 text-sm text-muted-foreground">
+                  <User className="h-4 w-4" />
+                  <span>{user.email}</span>
+                </div>
+                <Button variant="outline" size="sm" onClick={signOut}>
+                  <LogOut className="h-4 w-4 mr-1" />
+                  Sign Out
+                </Button>
+              </>
+            ) : (
+              <Button variant="outline" size="sm" asChild>
+                <Link to="/auth">
+                  <LogIn className="h-4 w-4 mr-1" />
+                  Sign In
+                </Link>
+              </Button>
+            )}
             <Button variant="hero" asChild>
               <Link to="/donate">Help Now</Link>
             </Button>
@@ -93,6 +114,25 @@ const Navigation = () => {
                   </Link>
                 );
               })}
+              {user ? (
+                <>
+                  <div className="flex items-center space-x-2 px-3 py-2 text-sm text-muted-foreground">
+                    <User className="h-4 w-4" />
+                    <span>{user.email}</span>
+                  </div>
+                  <Button variant="outline" onClick={signOut} className="w-full">
+                    <LogOut className="h-4 w-4 mr-1" />
+                    Sign Out
+                  </Button>
+                </>
+              ) : (
+                <Button variant="outline" asChild className="w-full">
+                  <Link to="/auth">
+                    <LogIn className="h-4 w-4 mr-1" />
+                    Sign In
+                  </Link>
+                </Button>
+              )}
               <Button variant="hero" asChild className="mt-4">
                 <Link to="/donate">Help Now</Link>
               </Button>
