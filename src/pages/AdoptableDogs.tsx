@@ -167,12 +167,18 @@ export default function AdoptableDogs() {
     if (newFilters.search) {
       filtered = filtered.filter(dog => 
         dog.name.toLowerCase().includes(newFilters.search.toLowerCase()) ||
-        dog.breed.toLowerCase().includes(newFilters.search.toLowerCase()) ||
         dog.description.toLowerCase().includes(newFilters.search.toLowerCase())
       );
     }
 
     setFilteredDogs(filtered);
+  };
+
+  const handleKeyDown = (e: React.KeyboardEvent) => {
+    if (e.key === 'Escape') {
+      setFilters({ size: "", gender: "", status: "", search: "" });
+      setFilteredDogs(dogs);
+    }
   };
 
   const getStatusColor = (status: Dog["status"]) => {
@@ -209,11 +215,16 @@ export default function AdoptableDogs() {
             </CardTitle>
           </CardHeader>
           <CardContent>
-            <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-5 gap-4" onKeyDown={handleKeyDown}>
               <Input
-                placeholder="Search by name..."
+                placeholder="Search by name... (Press ESC to clear all)"
                 value={filters.search}
                 onChange={(e) => handleFilterChange("search", e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter') {
+                    e.preventDefault();
+                  }
+                }}
               />
               
               <select
