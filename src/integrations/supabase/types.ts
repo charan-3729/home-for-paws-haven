@@ -14,7 +14,63 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      adoption_applications: {
+        Row: {
+          address: string
+          applicant_email: string
+          applicant_name: string
+          applicant_phone: string
+          created_at: string
+          dog_id: number
+          dog_name: string
+          has_pets: boolean
+          has_yard: boolean
+          housing_type: string
+          id: string
+          pet_experience: string | null
+          reason_for_adoption: string
+          status: string
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          address: string
+          applicant_email: string
+          applicant_name: string
+          applicant_phone: string
+          created_at?: string
+          dog_id: number
+          dog_name: string
+          has_pets?: boolean
+          has_yard?: boolean
+          housing_type: string
+          id?: string
+          pet_experience?: string | null
+          reason_for_adoption: string
+          status?: string
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          address?: string
+          applicant_email?: string
+          applicant_name?: string
+          applicant_phone?: string
+          created_at?: string
+          dog_id?: number
+          dog_name?: string
+          has_pets?: boolean
+          has_yard?: boolean
+          housing_type?: string
+          id?: string
+          pet_experience?: string | null
+          reason_for_adoption?: string
+          status?: string
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
