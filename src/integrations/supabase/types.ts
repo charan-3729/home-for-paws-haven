@@ -71,6 +71,60 @@ export type Database = {
         }
         Relationships: []
       }
+      stray_dog_reports: {
+        Row: {
+          condition: string
+          contact_email: string | null
+          contact_name: string
+          contact_phone: string
+          created_at: string
+          dog_color: string
+          dog_description: string
+          dog_size: string
+          id: string
+          location: string
+          notes: string | null
+          photo_urls: string[] | null
+          reporter_id: string | null
+          status: string
+          updated_at: string
+        }
+        Insert: {
+          condition: string
+          contact_email?: string | null
+          contact_name: string
+          contact_phone: string
+          created_at?: string
+          dog_color: string
+          dog_description: string
+          dog_size: string
+          id?: string
+          location: string
+          notes?: string | null
+          photo_urls?: string[] | null
+          reporter_id?: string | null
+          status?: string
+          updated_at?: string
+        }
+        Update: {
+          condition?: string
+          contact_email?: string | null
+          contact_name?: string
+          contact_phone?: string
+          created_at?: string
+          dog_color?: string
+          dog_description?: string
+          dog_size?: string
+          id?: string
+          location?: string
+          notes?: string | null
+          photo_urls?: string[] | null
+          reporter_id?: string | null
+          status?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never

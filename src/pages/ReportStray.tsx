@@ -8,6 +8,8 @@ import { useForm } from "react-hook-form";
 import { useToast } from "@/hooks/use-toast";
 import { MapPin, Camera, Phone } from "lucide-react";
 import Navigation from "@/components/Navigation";
+import { supabase } from "@/integrations/supabase/client";
+import { useAuth } from "@/hooks/useAuth";
 
 interface ReportForm {
   dogDescription: string;
@@ -24,7 +26,9 @@ interface ReportForm {
 export default function ReportStray() {
   const [photos, setPhotos] = useState<File[]>([]);
   const [location, setLocation] = useState<string>("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const { toast } = useToast();
+  const { user } = useAuth();
   
   const form = useForm<ReportForm>({
     defaultValues: {
@@ -68,14 +72,50 @@ export default function ReportStray() {
     setPhotos(prev => [...prev, ...files].slice(0, 5));
   };
 
-  const onSubmit = (data: ReportForm) => {
-    toast({
-      title: "Report submitted successfully!",
-      description: "Thank you for helping a dog in need. We'll contact you soon.",
-    });
-    form.reset();
-    setPhotos([]);
-    setLocation("");
+  const onSubmit = async (data: ReportForm) => {
+    setIsSubmitting(true);
+    
+    try {
+      const reportData = {
+        reporter_id: user?.id || null,
+        dog_description: data.dogDescription,
+        dog_size: data.dogSize,
+        dog_color: data.dogColor,
+        location: data.location,
+        condition: data.condition,
+        notes: data.notes || null,
+        contact_name: data.contactName,
+        contact_phone: data.contactPhone,
+        contact_email: data.contactEmail || null,
+        photo_urls: [], // TODO: Handle photo uploads
+      };
+
+      const { error } = await supabase
+        .from('stray_dog_reports')
+        .insert([reportData]);
+
+      if (error) {
+        throw error;
+      }
+
+      toast({
+        title: "Report submitted successfully!",
+        description: "Thank you for helping a dog in need. We'll contact you soon.",
+      });
+      
+      form.reset();
+      setPhotos([]);
+      setLocation("");
+    } catch (error) {
+      console.error('Error submitting report:', error);
+      toast({
+        title: "Error submitting report",
+        description: "Please try again later.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -310,8 +350,8 @@ export default function ReportStray() {
                     />
                   </div>
 
-                  <Button type="submit" className="w-full" size="lg">
-                    Submit Report
+                  <Button type="submit" className="w-full" size="lg" disabled={isSubmitting}>
+                    {isSubmitting ? "Submitting..." : "Submit Report"}
                   </Button>
                 </form>
               </Form>
