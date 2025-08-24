@@ -8,62 +8,62 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* Base colors - matching the logo's aesthetic */
-    --background: 35 15% 96%;
-    --foreground: 210 25% 15%;
+    /* Base colors - clean and fresh */
+    --background: 0 0% 100%;
+    --foreground: 222 13% 16%;
 
     --card: 0 0% 100%;
-    --card-foreground: 210 25% 15%;
+    --card-foreground: 222 13% 16%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 210 25% 15%;
+    --popover-foreground: 222 13% 16%;
 
-    /* Primary - deep navy blue from logo */
-    --primary: 210 85% 25%;
-    --primary-foreground: 0 0% 98%;
-    --primary-hover: 210 85% 20%;
-    --primary-glow: 210 70% 40%;
+    /* Primary - vibrant coral/salmon */
+    --primary: 14 90% 53%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 14 85% 48%;
+    --primary-glow: 14 100% 70%;
 
-    /* Secondary - warm tan from logo background */
-    --secondary: 35 45% 70%;
-    --secondary-foreground: 210 25% 15%;
+    /* Secondary - soft lavender */
+    --secondary: 250 60% 92%;
+    --secondary-foreground: 250 60% 25%;
 
     /* Muted tones */
-    --muted: 35 15% 92%;
-    --muted-foreground: 25 10% 45%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
 
-    /* Accent - vibrant blue for actions */
-    --accent: 205 90% 55%;
-    --accent-foreground: 0 0% 98%;
-    --accent-hover: 205 90% 45%;
+    /* Accent - bright purple */
+    --accent: 262 83% 58%;
+    --accent-foreground: 0 0% 100%;
+    --accent-hover: 262 80% 53%;
 
-    /* Success - nature green */
-    --success: 140 60% 45%;
-    --success-foreground: 0 0% 98%;
+    /* Success - emerald green */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
 
-    /* Warning - warm amber */
-    --warning: 35 90% 55%;
-    --warning-foreground: 25 15% 15%;
+    /* Warning - golden yellow */
+    --warning: 38 92% 50%;
+    --warning-foreground: 38 20% 15%;
 
-    --destructive: 0 75% 55%;
-    --destructive-foreground: 0 0% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 35 20% 85%;
-    --input: 35 20% 85%;
-    --ring: 15 75% 55%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 262 83% 58%;
 
     --radius: 0.75rem;
 
-    /* Gradients for beautiful effects */
-    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary-glow)) 100%);
-    --gradient-warm: linear-gradient(135deg, hsl(var(--secondary)) 0%, hsl(var(--primary)) 100%);
-    --gradient-sky: linear-gradient(135deg, hsl(var(--accent)) 0%, hsl(205 80% 70%) 100%);
-    --gradient-success: linear-gradient(135deg, hsl(var(--success)) 0%, hsl(140 70% 60%) 100%);
+    /* Beautiful gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--accent)) 100%);
+    --gradient-warm: linear-gradient(135deg, hsl(var(--primary-glow)) 0%, hsl(var(--primary)) 100%);
+    --gradient-sky: linear-gradient(135deg, hsl(var(--accent)) 0%, hsl(200 100% 70%) 100%);
+    --gradient-success: linear-gradient(135deg, hsl(var(--success)) 0%, hsl(142 90% 50%) 100%);
 
-    /* Shadows */
-    --shadow-soft: 0 4px 20px hsl(var(--primary) / 0.1);
-    --shadow-warm: 0 8px 30px hsl(var(--primary) / 0.15);
-    --shadow-glow: 0 0 30px hsl(var(--primary-glow) / 0.3);
+    /* Enhanced shadows */
+    --shadow-soft: 0 4px 25px hsl(var(--primary) / 0.15);
+    --shadow-warm: 0 10px 40px hsl(var(--primary) / 0.2);
+    --shadow-glow: 0 0 40px hsl(var(--primary-glow) / 0.4);
 
     /* Animations */
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -87,33 +87,33 @@ All colors MUST be HSL.
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
+    --background: 222 47% 11%;
     --foreground: 210 40% 98%;
 
-    --card: 222.2 84% 4.9%;
+    --card: 222 47% 11%;
     --card-foreground: 210 40% 98%;
 
-    --popover: 222.2 84% 4.9%;
+    --popover: 222 47% 11%;
     --popover-foreground: 210 40% 98%;
 
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
+    --primary: 14 90% 53%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 250 20% 25%;
+    --secondary-foreground: 250 60% 90%;
 
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
 
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
+    --accent: 262 83% 58%;
+    --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 262 83% 58%;
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;

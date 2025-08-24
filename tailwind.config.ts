@@ -78,12 +78,16 @@ export default {
 				'gradient-hero': 'var(--gradient-hero)',
 				'gradient-warm': 'var(--gradient-warm)',
 				'gradient-sky': 'var(--gradient-sky)',
-				'gradient-success': 'var(--gradient-success)'
+				'gradient-success': 'var(--gradient-success)',
+				'gradient-coral': 'linear-gradient(135deg, hsl(14 90% 53%) 0%, hsl(14 100% 70%) 100%)',
+				'gradient-purple': 'linear-gradient(135deg, hsl(262 83% 58%) 0%, hsl(250 60% 92%) 100%)'
 			},
 			boxShadow: {
 				'soft': 'var(--shadow-soft)',
 				'warm': 'var(--shadow-warm)',
-				'glow': 'var(--shadow-glow)'
+				'glow': 'var(--shadow-glow)',
+				'coral': '0 8px 32px hsl(14 90% 53% / 0.3)',
+				'purple': '0 8px 32px hsl(262 83% 58% / 0.3)'
 			},
 			transitionTimingFunction: {
 				'smooth': 'var(--transition-smooth)',
