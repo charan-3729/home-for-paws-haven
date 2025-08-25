@@ -125,6 +125,66 @@ export type Database = {
         }
         Relationships: []
       }
+      volunteer_applications: {
+        Row: {
+          address: string | null
+          applicant_email: string
+          applicant_name: string
+          applicant_phone: string | null
+          availability: string
+          background_check_consent: boolean
+          created_at: string
+          date_of_birth: string | null
+          emergency_contact_name: string
+          emergency_contact_phone: string
+          experience_with_animals: string | null
+          id: string
+          occupation: string | null
+          status: string
+          updated_at: string
+          user_id: string | null
+          volunteer_interests: string[]
+        }
+        Insert: {
+          address?: string | null
+          applicant_email: string
+          applicant_name: string
+          applicant_phone?: string | null
+          availability: string
+          background_check_consent?: boolean
+          created_at?: string
+          date_of_birth?: string | null
+          emergency_contact_name: string
+          emergency_contact_phone: string
+          experience_with_animals?: string | null
+          id?: string
+          occupation?: string | null
+          status?: string
+          updated_at?: string
+          user_id?: string | null
+          volunteer_interests?: string[]
+        }
+        Update: {
+          address?: string | null
+          applicant_email?: string
+          applicant_name?: string
+          applicant_phone?: string | null
+          availability?: string
+          background_check_consent?: boolean
+          created_at?: string
+          date_of_birth?: string | null
+          emergency_contact_name?: string
+          emergency_contact_phone?: string
+          experience_with_animals?: string | null
+          id?: string
+          occupation?: string | null
+          status?: string
+          updated_at?: string
+          user_id?: string | null
+          volunteer_interests?: string[]
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never

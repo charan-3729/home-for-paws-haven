@@ -8,6 +8,7 @@ import { useForm } from "react-hook-form";
 import { useToast } from "@/hooks/use-toast";
 import { Phone, Mail, MapPin, Clock, Heart, Users, MessageSquare } from "lucide-react";
 import Navigation from "@/components/Navigation";
+import VolunteerApplicationForm from "@/components/VolunteerApplicationForm";
 
 interface ContactForm {
   name: string;
@@ -359,9 +360,7 @@ export default function Contact() {
               Join our volunteer team and help us make a difference in the lives of rescue dogs.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button variant="secondary" size="lg">
-                Volunteer Application
-              </Button>
+              <VolunteerApplicationForm />
               <Button variant="outline" size="lg" className="bg-transparent border-white text-white hover:bg-white/10">
                 Foster Program
               </Button>

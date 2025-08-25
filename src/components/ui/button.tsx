@@ -22,6 +22,7 @@ const buttonVariants = cva(
         accent: "bg-accent text-accent-foreground hover:bg-accent-hover shadow-soft transition-smooth",
         success: "bg-gradient-success text-success-foreground hover:shadow-glow transform hover:scale-105 transition-all duration-300",
         warm: "bg-gradient-warm text-primary-foreground hover:shadow-warm transform hover:scale-105 transition-all duration-300",
+        gold: "bg-gradient-gold text-gold-foreground hover:shadow-gold-glow transform hover:scale-105 transition-all duration-300 font-semibold animate-glow",
       },
       size: {
         default: "h-10 px-4 py-2",

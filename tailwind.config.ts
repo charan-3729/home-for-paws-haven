@@ -55,6 +55,12 @@ export default {
 					DEFAULT: 'hsl(var(--warning))',
 					foreground: 'hsl(var(--warning-foreground))'
 				},
+				gold: {
+					DEFAULT: 'hsl(var(--gold))',
+					foreground: 'hsl(var(--gold-foreground))',
+					hover: 'hsl(var(--gold-hover))',
+					glow: 'hsl(var(--gold-glow))'
+				},
 				popover: {
 					DEFAULT: 'hsl(var(--popover))',
 					foreground: 'hsl(var(--popover-foreground))'
@@ -80,14 +86,17 @@ export default {
 				'gradient-sky': 'var(--gradient-sky)',
 				'gradient-success': 'var(--gradient-success)',
 				'gradient-coral': 'linear-gradient(135deg, hsl(14 90% 53%) 0%, hsl(14 100% 70%) 100%)',
-				'gradient-purple': 'linear-gradient(135deg, hsl(262 83% 58%) 0%, hsl(250 60% 92%) 100%)'
+				'gradient-purple': 'linear-gradient(135deg, hsl(262 83% 58%) 0%, hsl(250 60% 92%) 100%)',
+				'gradient-gold': 'linear-gradient(135deg, hsl(43 96% 56%) 0%, hsl(43 100% 70%) 100%)'
 			},
 			boxShadow: {
 				'soft': 'var(--shadow-soft)',
 				'warm': 'var(--shadow-warm)',
 				'glow': 'var(--shadow-glow)',
 				'coral': '0 8px 32px hsl(14 90% 53% / 0.3)',
-				'purple': '0 8px 32px hsl(262 83% 58% / 0.3)'
+				'purple': '0 8px 32px hsl(262 83% 58% / 0.3)',
+				'gold': '0 8px 32px hsl(43 96% 56% / 0.4)',
+				'gold-glow': '0 0 40px hsl(43 100% 70% / 0.6)'
 			},
 			transitionTimingFunction: {
 				'smooth': 'var(--transition-smooth)',

@@ -45,6 +45,12 @@ All colors MUST be HSL.
     --warning: 38 92% 50%;
     --warning-foreground: 38 20% 15%;
 
+    /* Gold shiny colors */
+    --gold: 43 96% 56%;
+    --gold-foreground: 43 20% 15%;
+    --gold-hover: 43 90% 51%;
+    --gold-glow: 43 100% 70%;
+
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
