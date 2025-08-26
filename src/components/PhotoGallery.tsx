@@ -6,15 +6,15 @@ import dog5 from "@/assets/dog-5.jpg";
 import dog6 from "@/assets/dog-6.jpg";
 
 const PhotoGallery = () => {
-  const photos = [
+const photos = [
     {
-      src: dog1,
-      alt: "Happy rescue dog playing in park",
+      src: "/lovable-uploads/5d0facae-aced-41e4-bf9a-85eea2911ebf.png",
+      alt: "Happy rescue dog with golden fur looking hopeful",
       title: "Charlie's New Beginning"
     },
     {
-      src: dog2,
-      alt: "Rescued street dog receiving medical care",
+      src: "/lovable-uploads/8f7237f2-0d0b-4c37-bb2f-f0a37788a265.png",
+      alt: "Beautiful mixed breed dog ready for adoption",
       title: "Emergency Rescue"
     },
     {
