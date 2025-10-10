@@ -6,22 +6,22 @@ const PhotoGallery = () => {
     {
       src: "/lovable-uploads/5d0facae-aced-41e4-bf9a-85eea2911ebf.png",
       alt: "Happy rescue dog with golden fur looking hopeful",
-      title: "Charlie's New Beginning"
+      title: "Looking for Love"
     },
     {
       src: "/lovable-uploads/8f7237f2-0d0b-4c37-bb2f-f0a37788a265.png",
       alt: "Beautiful mixed breed dog ready for adoption",
-      title: "Emergency Rescue"
+      title: "Ready for a Home"
     },
     {
       src: rescueDog1,
       alt: "Rescued street dog with light golden fur looking hopeful",
-      title: "Luna's Transformation"
+      title: "Sweet & Gentle"
     },
     {
       src: rescueDog2,
       alt: "Beautiful tan and white mixed breed dog in safe shelter",
-      title: "Max's Second Chance"
+      title: "Full of Hope"
     }
   ];
 
@@ -31,11 +31,11 @@ const PhotoGallery = () => {
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold mb-4">
             Our
-            <span className="bg-gradient-hero bg-clip-text text-transparent"> Success Stories</span>
+            <span className="bg-gradient-hero bg-clip-text text-transparent"> Rescued Dogs</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            See the amazing transformations and happy moments from our rescue efforts. 
-            Every photo tells a story of hope, healing, and new beginnings.
+            Meet some of the wonderful dogs we've rescued from the streets of Hyderabad and Telangana. 
+            Each one is looking for a loving forever home.
           </p>
         </div>
 
