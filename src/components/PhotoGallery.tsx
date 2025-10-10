@@ -1,8 +1,12 @@
-import rescueDog1 from "@/assets/rescue-dog-1.jpg";
-import rescueDog2 from "@/assets/rescue-dog-2.jpg";
+import dog1 from "@/assets/dog-1.jpg";
+import dog2 from "@/assets/dog-2.jpg";
+import dog3 from "@/assets/dog-3.jpg";
+import dog4 from "@/assets/dog-4.jpg";
+import dog5 from "@/assets/dog-5.jpg";
+import dog6 from "@/assets/dog-6.jpg";
 
 const PhotoGallery = () => {
-  const photos = [
+const photos = [
     {
       src: "/lovable-uploads/5d0facae-aced-41e4-bf9a-85eea2911ebf.png",
       alt: "Happy rescue dog with golden fur looking hopeful",
@@ -14,14 +18,24 @@ const PhotoGallery = () => {
       title: "Emergency Rescue"
     },
     {
-      src: rescueDog1,
-      alt: "Rescued street dog with light golden fur looking hopeful",
-      title: "Luna's Transformation"
+      src: dog3,
+      alt: "Family adopting a rescue dog",
+      title: "Forever Family Found"
     },
     {
-      src: rescueDog2,
-      alt: "Beautiful tan and white mixed breed dog in safe shelter",
-      title: "Max's Second Chance"
+      src: dog4,
+      alt: "Multiple rescue dogs playing together",
+      title: "Happy Together"
+    },
+    {
+      src: dog5,
+      alt: "Puppy receiving veterinary care",
+      title: "Medical Care"
+    },
+    {
+      src: dog6,
+      alt: "Dogs in shelter sanctuary",
+      title: "Safe Haven"
     }
   ];
 

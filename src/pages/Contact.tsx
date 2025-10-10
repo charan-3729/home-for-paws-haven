@@ -45,7 +45,7 @@ export default function Contact() {
     {
       icon: Phone,
       title: "Emergency Rescue Hotline",
-      content: "+91 9876543210",
+      content: "(555) 123-DOGS",
       description: "24/7 for urgent rescue situations",
       urgent: true
     },
@@ -58,7 +58,7 @@ export default function Contact() {
     {
       icon: MapPin,
       title: "Visit Our Shelter",
-      content: "Hyderabad, Telangana, India",
+      content: "123 Rescue Lane, Compassion City, CC 12345",
       description: "By appointment only"
     },
     {
