@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Heart, MapPin, Calendar, Filter } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import AdoptionApplicationForm from "@/components/AdoptionApplicationForm";
@@ -115,6 +116,7 @@ export default function AdoptableDogs() {
   const [filteredDogs, setFilteredDogs] = useState<Dog[]>(mockDogs);
   const [selectedDog, setSelectedDog] = useState<Dog | null>(null);
   const [showApplicationForm, setShowApplicationForm] = useState(false);
+  const [showDetailsModal, setShowDetailsModal] = useState(false);
   const [filters, setFilters] = useState({
     size: "",
     gender: "",
@@ -342,7 +344,14 @@ export default function AdoptableDogs() {
                     <Heart className="h-4 w-4 mr-2" />
                     {dog.status === "Available" ? "Apply to Adopt" : dog.status}
                   </Button>
-                  <Button variant="outline" size="sm">
+                  <Button 
+                    variant="outline" 
+                    size="sm"
+                    onClick={() => {
+                      setSelectedDog(dog);
+                      setShowDetailsModal(true);
+                    }}
+                  >
                     Learn More
                   </Button>
                 </div>
@@ -358,6 +367,95 @@ export default function AdoptableDogs() {
             </p>
           </div>
         )}
+
+        {/* Dog Details Modal */}
+        <Dialog open={showDetailsModal} onOpenChange={setShowDetailsModal}>
+          <DialogContent className="max-w-3xl max-h-[90vh] overflow-y-auto">
+            {selectedDog && (
+              <>
+                <DialogHeader>
+                  <DialogTitle className="text-2xl">{selectedDog.name}</DialogTitle>
+                </DialogHeader>
+                <div className="space-y-6">
+                  <div className="aspect-video bg-muted relative overflow-hidden rounded-lg">
+                    <img 
+                      src={selectedDog.images[0]} 
+                      alt={selectedDog.name}
+                      className="w-full h-full object-cover"
+                    />
+                    <Badge className={`absolute top-3 right-3 ${getStatusColor(selectedDog.status)}`}>
+                      {selectedDog.status}
+                    </Badge>
+                  </div>
+
+                  <div className="grid grid-cols-2 gap-4">
+                    <div>
+                      <p className="text-sm text-muted-foreground">Age</p>
+                      <p className="font-medium">{selectedDog.age}</p>
+                    </div>
+                    <div>
+                      <p className="text-sm text-muted-foreground">Gender</p>
+                      <p className="font-medium">{selectedDog.gender}</p>
+                    </div>
+                    <div>
+                      <p className="text-sm text-muted-foreground">Size</p>
+                      <p className="font-medium">{selectedDog.size}</p>
+                    </div>
+                    <div>
+                      <p className="text-sm text-muted-foreground">Breed</p>
+                      <p className="font-medium">{selectedDog.breed}</p>
+                    </div>
+                  </div>
+
+                  <div>
+                    <h3 className="font-semibold mb-2 flex items-center gap-2">
+                      <MapPin className="h-4 w-4" />
+                      Rescue Location
+                    </h3>
+                    <p className="text-muted-foreground">{selectedDog.location}</p>
+                  </div>
+
+                  <div>
+                    <h3 className="font-semibold mb-2 flex items-center gap-2">
+                      <Calendar className="h-4 w-4" />
+                      Rescue Date
+                    </h3>
+                    <p className="text-muted-foreground">
+                      {new Date(selectedDog.rescueDate).toLocaleDateString('en-IN', { 
+                        year: 'numeric', 
+                        month: 'long', 
+                        day: 'numeric' 
+                      })}
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="font-semibold mb-2">About {selectedDog.name}</h3>
+                    <p className="text-muted-foreground">{selectedDog.description}</p>
+                  </div>
+
+                  <div className="bg-muted/50 p-4 rounded-lg">
+                    <h3 className="font-semibold mb-2">Medical Information</h3>
+                    <p className="text-muted-foreground">{selectedDog.medicalNotes}</p>
+                  </div>
+
+                  {selectedDog.status === "Available" && (
+                    <Button 
+                      className="w-full"
+                      onClick={() => {
+                        setShowDetailsModal(false);
+                        handleApplyToAdopt(selectedDog);
+                      }}
+                    >
+                      <Heart className="h-4 w-4 mr-2" />
+                      Apply to Adopt {selectedDog.name}
+                    </Button>
+                  )}
+                </div>
+              </>
+            )}
+          </DialogContent>
+        </Dialog>
 
         {/* Adoption Application Form Modal */}
         {selectedDog && (
