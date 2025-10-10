@@ -16,7 +16,6 @@ const Navigation = () => {
     { path: "/adopt", label: "Adopt", icon: Dog },
     { path: "/report", label: "Report a Stray", icon: FileText },
     { path: "/donate", label: "Donate", icon: DollarSign },
-    { path: "/stories", label: "Success Stories", icon: Heart },
     { path: "/contact", label: "Contact", icon: Phone },
   ];
 

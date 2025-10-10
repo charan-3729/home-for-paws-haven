@@ -8,7 +8,6 @@ import HomePage from "./pages/HomePage";
 import ReportStray from "./pages/ReportStray";
 import AdoptableDogs from "./pages/AdoptableDogs";
 import Donate from "./pages/Donate";
-import RescueStories from "./pages/RescueStories";
 import Contact from "./pages/Contact";
 import AuthPage from "./pages/AuthPage";
 import NotFound from "./pages/NotFound";
@@ -27,7 +26,6 @@ const App = () => (
             <Route path="/report" element={<ReportStray />} />
             <Route path="/adopt" element={<AdoptableDogs />} />
             <Route path="/donate" element={<Donate />} />
-            <Route path="/stories" element={<RescueStories />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/auth" element={<AuthPage />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
